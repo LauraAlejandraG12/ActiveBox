@@ -1,0 +1,601 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cardo:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.seccion1{
+    background-image:
+        linear-gradient(
+            rgba(36, 42, 73, 0.85),
+            rgba(36, 42, 73, 0.85)
+        ),
+        url("../assets/img/Layer 34.png");
+
+    width: 100%;
+    height: 90vh;
+    font-family: "Open Sans";
+    background-size: cover;
+    background-position: center;
+  
+  
+}
+
+header{
+    display: grid;
+    grid-template-columns: repeat(2, 80vh);
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 30px;
+}
+
+header img{
+    width: 25vh;
+}
+
+nav{
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(5, auto);
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.line{
+    background-color: rgb(109, 109, 109);
+    width: 160vh;
+    height: 1px;
+    margin-left: 170px;
+    margin-top: 30px;
+}
+
+.textSec1{
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding-top: 110px;
+}
+
+.textSec1 h2{
+    font-size: 45px;
+    line-height: 1.1;
+    color: white;
+}
+
+.textSec1 p{
+    color:white;
+    font-weight: 300;
+    padding: 0 58vh;
+    padding-top: 20px;
+    padding-bottom: 45px;
+}
+
+.textSec1 button{
+    width: 150px;
+    height: 35px;
+    font-size: 10px;
+    background-color: #e74647;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* secion2 */
+
+.seccion2{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 280px);
+    justify-content: center;
+    text-align: center;
+    padding: 60px;
+    gap: 70px;
+    font-family: "Open Sans";
+}
+
+.artSec2 img{
+    width: 45px;
+}
+
+.artSec2 h4{
+    color: rgb(53, 53, 53);
+    font-size: 13px;
+    padding-top: 15px;
+}
+
+.artSec2 p{
+    font-size: 12px;
+    padding-top: 15px;
+    color: grey;
+}
+
+
+.artSec1 img{
+    width: 30px;
+    height: 40px;
+}
+
+.artSec1 h4{
+    color: rgb(53, 53, 53);
+    font-size: 13px;
+    padding-top: 15px;
+}
+
+.artSec1 p{
+    font-size: 12px;
+    padding-top: 15px;
+    color: grey;
+}
+
+.artSec3 img{
+    width: 35px;
+    height: 38px;
+}
+
+.artSec3 h4{
+    color: rgb(53, 53, 53);
+    font-size: 13px;
+    padding-top: 15px;
+}
+
+.artSec3 p{
+    font-size: 12px;
+    padding-top: 15px;
+    color: grey;
+}
+
+.artSec img{
+    width: 38px;
+    height: 38px;
+}
+
+.artSec h4{
+    color: rgb(53, 53, 53);
+    font-size: 13px;
+    padding-top: 15px;
+}
+
+.artSec p{
+    font-size: 12px;
+    padding-top: 15px;
+    color: grey;
+}
+
+/* seccion3 */
+
+.seccion3{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 335px);
+    justify-content:center;
+}
+
+.seccion3 img{
+    width: 55vh;
+}
+
+
+/* seccion4 */
+
+.seccion4{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 260px);
+    justify-content: center;
+    padding: 15vh 20vh;
+}
+
+.artSec4 img.imgP{
+    width: 230px
+}
+
+.artSec4 h4{
+    font-family: "Raleway";
+    color: rgb(59, 59, 59);
+    font-size: 18px;
+    font-weight: 500;
+    padding-top: 20px;
+}
+
+.artSec4 .LP{
+    font-size: 11px;
+    color: #e74647;
+    font-family: "Open Sans";
+    font-weight: 600;
+    padding-bottom: 20px;
+    padding-top: 5px;
+}
+
+.artSec4 P{
+    font-family: "Open Sans";
+    color: rgb(87, 87, 87);
+    font-size: 13px;
+    padding-right: 35px;
+    padding-bottom: 30px;
+}
+
+.redSocial{
+    display: grid;
+    grid-template-columns: repeat(3, 36px);
+    gap: 6px;
+}
+
+.redSocial img{
+    width: 14px;
+    justify-self: center;
+    align-self: center;
+    border: 1px solid #e0e0e0;
+    padding: 10px;
+     box-sizing: content-box;
+     cursor: pointer;
+}
+
+.redSocial .R1{
+    width: 14px;
+    height: 11px;
+}
+
+.redSocial .R2{
+    height: 14px;
+    width: 10px;
+}
+
+/* seccion5 */
+
+.seccion5{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 670px);
+}
+
+.seccion5 img{
+    width: 120vh;
+}
+
+.conText5{
+    padding-right: 50px;
+    background-color: #53344a;
+    padding: 20px 15vh;
+    padding-top: 20vh;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.conText5 .P5{
+    font-size: 30px;
+    font-family: "Cardo Italic";
+    color: white;
+    line-height: 1.1;
+    padding-right: 40px;
+    font-weight: 200;
+}
+
+.conText5 .P25{
+    font-size: 12px;
+    color: white;
+    font-family: "Open Sans";
+    font-weight: 600;
+    padding-top: 20px;
+}
+
+
+/* seccion6 */
+
+.seccion6{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    font-family: "Raleway";
+    padding: 15vh 0;
+    text-align: center;
+}
+
+.seccion6 .tittle{
+    font-size: 25px;
+    color:rgb(53, 52, 52);
+}
+
+.seccion6 .textSec6{
+    font-size: 11px;
+    font-weight: 700;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.seccion6 button{
+    height: 40px;
+    background-color: #e74647;
+    color: white;
+    border: none;
+    font-family: "Raleway";
+    width: 200px;   
+    justify-self: center;
+}
+
+
+/* footer */
+
+.conTextF{
+    width: 100%;
+    background-color: #3b3e63;
+    display: grid;
+    justify-content: center;
+    padding: 10vh 40vh;
+    justify-self: center;
+    text-align: center;
+    font-family: "Raleway";
+    grid-template-columns: 5fr 5fr 5fr;
+        grid-template-areas:"texto1 texto2 texto3";
+    gap: 20px;
+}
+.conTextF h4{
+    font-size: 13px;
+    color: white;
+    padding-bottom: 15px;
+}
+
+.conTextF p{
+    color: rgb(129, 128, 128);
+    font-size: 13px;
+}
+
+.imgR img{
+    width: 14px;
+    border: 1px solid #e0e0e0;
+    padding: 10px;
+    box-sizing: content-box;
+    cursor: pointer;
+}
+
+.imgR .imgR1{
+    width: 15px;
+    height: 13px;
+}
+
+.imgR .imgR2{
+    height: 13px;
+    width: 10px;
+}
+
+.footer{
+    background-color: #303455;
+    color: rgb(129, 128, 128);
+    font-family: "Open Sans";
+    justify-content: center;
+    display: grid;
+    padding: 20px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.footer span{
+    color: white;
+}
+
+/* media queries */
+
+@Media (max-width: 1279px){
+
+
+    .seccion1{
+        height: 130vh;
+    }
+
+    header{
+        grid-template-columns: repeat(2, 90vh);
+    }
+
+    .line{
+        width: 190vh;
+    }
+
+   .seccion2{
+        grid-template-columns: repeat(2, 280px);
+    }
+
+    /* seccion3 */
+
+    .seccion3{
+        grid-template-columns: repeat(4, 230px);
+    }
+
+    .seccion3 img{
+        width: 55vh;
+    }
+
+    /* seccion4 */
+
+    .seccion4{
+        grid-template-columns: repeat(2, 350px);
+        padding-left:50vh;
+        gap: 30px;
+    }
+    .artSec4 img.imgP{
+        width: 230px
+}
+
+    .artSec4 P{
+        padding-right: 90px;
+    }
+
+
+    /* seccion5 */
+
+    .seccion5{
+        grid-template-columns: repeat(2, 460px);
+    }
+
+    .seccion5 img{
+        width: 150vh;
+    }
+
+    .conText5 .P5{
+        font-size: 28px;
+        padding-right: 10px;
+    }
+}
+
+@Media (max-width: 920px){
+
+    header{
+    display: flex;
+    gap: 70px;
+    }
+
+    .line{
+       width: 150vh;
+       margin-left: 70px;
+    }
+
+    /* seccion3 */
+    .seccion3{
+        grid-template-columns: repeat(2, 380px);
+    }
+
+    .seccion3 img{
+        width: 93vh;
+    }
+
+    /* seccion4 */
+    
+    .seccion4{
+         grid-template-columns: repeat(2, 300px);
+         padding-left: 40vh;
+    }
+
+    /* seccion5 */
+    
+    .seccion5{
+        grid-template-columns: repeat(2, 400px);
+    }
+
+    .seccion5 img{
+        width: 120vh;
+    }
+
+    .conText5 .P5{
+        font-size: 23px;
+        padding-right: 10px;
+    }
+
+    .conText5 .P25{
+        font-size: 10px;
+    }
+
+}
+
+@Media (max-width: 768px){
+    
+    header{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    }
+
+    .line{
+       width: 80vh;
+       margin-left: 70px;
+    }
+
+    .textSec1 h2{
+        font-size: 30px;
+        
+    }
+
+    .textSec1 p{
+        padding: 0 10px;
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+
+    /* seccion2 */
+
+    .seccion2{
+        grid-template-columns: repeat(1, 280px);
+    }
+
+    /* seccion3 */
+
+    .seccion3{
+        grid-template-columns: repeat(1, 230px);
+         padding-right: 45vh;
+    }
+
+    .seccion3 img{
+        width: 100vh;
+    }
+
+    /* seccion4 */
+
+    .seccion4{
+         grid-template-columns: repeat(1, 300px);
+         padding-right:40vh;  
+    }
+
+    .artSec4 img.imgP{
+        width: 300px
+
+    }
+
+    /* seccion5 */
+
+    .seccion5{
+        grid-template-columns: repeat(1, 490px);
+    }
+
+    .conTextF{
+         padding: 10vh 10vh;
+    
+}
+
+}
+
+@Media (max-width: 480px){
+    
+    .seccion1{
+        height: 150vh;
+    }
+    .line{
+       width: 70vh;
+       margin-left: 30px;
+    }
+
+    /* seccion3 */
+
+    .seccion3{
+        grid-template-columns: repeat(1, 230px);
+         padding-right: 40vh;
+    }
+
+    .seccion3 img{
+        width: 90vh;
+    }
+
+    .artSec4 img.imgP{
+        width: 250px
+    }
+
+    /* seccion5 */
+
+    .seccion5{
+        grid-template-columns: repeat(1, 350px);
+    }
+
+     .seccion5 img{
+        width: 87vh;
+    }
+
+}
+
+
